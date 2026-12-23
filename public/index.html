@@ -1,0 +1,1048 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St. Mary's School, Bhadohi – ICSE & ISC</title>
+<meta name="description" content="St. Mary's School, Bhadohi. ICSE and ISC school since 1981.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--ox:#3a0a15;
+--red:#a3162b;
+--brass:#d4a93c;
+--paper:#f5f2ed;
+--ink:#1e1216;
+--mist:#e8e1d8;
+--mut:#6b5f62;
+--r:18px;
+}
+
+* {
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html {
+scroll-behavior:smooth;
+scroll-padding-top:90px;
+}
+
+body {
+font:16px/1.65 Figtree,system-ui,sans-serif;
+color:var(--ink);
+background:var(--paper);
+overflow-x:hidden;
+}
+
+h1,h2,h3 {
+font-family:Fraunces,Georgia,serif;
+line-height:1.1;
+font-weight:700;
+}
+
+a {color:inherit;}
+img {max-width:100%;display:block;}
+
+:focus-visible {
+outline:3px solid var(--brass);
+outline-offset:3px;
+}
+
+.wrap {
+width:min(1120px,92%);
+margin:auto;
+}
+
+section {padding:96px 0;}
+
+.h2 {
+font-size:clamp(2rem,4.4vw,3.2rem);
+margin-bottom:14px;
+}
+
+.lead {
+color:var(--mut);
+max-width:60ch;
+}
+
+.btn {
+display:inline-block;
+padding:13px 26px;
+border-radius:99px;
+font-weight:700;
+text-decoration:none;
+border:0;
+cursor:pointer;
+font-size:1rem;
+transition:transform .2s;
+}
+
+.btn:hover {transform:translateY(-2px);}
+
+.b1 {
+background:var(--brass);
+color:var(--ox);
+}
+
+.b2 {
+background:rgba(255,255,255,.14);
+color:#fff;
+border:1px solid rgba(255,255,255,.35);
+}
+
+/* NAVIGATION */
+
+nav {
+position:fixed;
+top:12px;
+left:50%;
+transform:translateX(-50%);
+width:min(1120px,94%);
+z-index:50;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:12px;
+padding:9px 12px 9px 16px;
+border-radius:20px;
+background:rgba(255,255,255,.12);
+border:1px solid rgba(255,255,255,.28);
+backdrop-filter:blur(18px);
+color:#fff;
+}
+
+nav.s {
+background:rgba(58,10,21,.85);
+}
+
+.brand {
+display:flex;
+align-items:center;
+gap:10px;
+text-decoration:none;
+font:700 1.05rem Fraunces,serif;
+}
+
+.brand img {
+width:36px;
+height:36px;
+border-radius:50%;
+}
+
+.links {
+display:flex;
+gap:4px;
+list-style:none;
+}
+
+.links a {
+display:block;
+padding:8px 13px;
+border-radius:12px;
+text-decoration:none;
+font-size:.92rem;
+}
+
+.menu {
+display:none;
+background:none;
+border:0;
+color:#fff;
+font-size:1.6rem;
+cursor:pointer;
+}
+
+/* HERO */
+
+#hero {
+background:radial-gradient(120% 90% at 80% 10%,#6b1426 0%,var(--ox) 55%,#21060d 100%);
+color:#fff;
+padding:150px 0 130px;
+}
+
+.hg {
+display:grid;
+grid-template-columns:1.15fr .85fr;
+gap:56px;
+align-items:center;
+}
+
+.hero-t {
+font-size:clamp(2.8rem,7vw,5.4rem);
+margin:18px 0;
+}
+
+.tag {
+display:inline-block;
+padding:7px 16px;
+border-radius:99px;
+font-size:.82rem;
+background:rgba(255,255,255,.1);
+}
+
+.verse {
+font:italic 500 1.2rem Fraunces,serif;
+color:#f0d9a0;
+margin-bottom:30px;
+}
+
+.arch {
+position:relative;
+border-radius:999px 999px 18px 18px;
+overflow:hidden;
+aspect-ratio:4/5;
+border:6px solid rgba(255,255,255,.14);
+}
+
+.arch img {
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.gl {
+background:rgba(255,255,255,.16);
+border:1px solid rgba(255,255,255,.3);
+backdrop-filter:blur(16px);
+border-radius:16px;
+}
+
+.arch .gl {
+position:absolute;
+left:14px;
+right:14px;
+bottom:14px;
+padding:12px 16px;
+font-size:.9rem;
+color:#fff;
+}
+
+/* STATISTICS */
+
+.stats {
+margin-top:-64px;
+position:relative;
+z-index:2;
+}
+
+.stats .wrap {
+display:grid;
+grid-template-columns:repeat(4,1fr);
+background:#fff;
+border-radius:var(--r);
+}
+
+.st {
+padding:28px 20px;
+text-align:center;
+border-right:1px solid var(--mist);
+}
+
+.st b {
+display:block;
+font:700 2.3rem Fraunces,serif;
+color:var(--red);
+}
+
+.st span {
+color:var(--mut);
+font-size:.9rem;
+}
+
+/* ABOUT */
+
+.two {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:56px;
+align-items:center;
+}
+
+.two img {
+border-radius:var(--r);
+aspect-ratio:4/3;
+object-fit:cover;
+width:100%;
+}
+
+.facts {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+margin-top:24px;
+}
+
+.facts div {
+padding:14px 16px;
+border-left:3px solid var(--brass);
+background:#fff;
+border-radius:0 12px 12px 0;
+font-size:.92rem;
+}
+
+.facts b {display:block;}
+
+.stages {
+margin-top:34px;
+display:grid;
+grid-template-columns:repeat(5,1fr);
+border-top:2px solid var(--ox);
+}
+
+.stage {padding:22px 18px 6px 0;}
+.stage h3 {font-size:1.25rem;}
+.stage small {color:var(--red);font-weight:700;}
+.stage p {color:var(--mut);font-size:.9rem;margin-top:6px;}
+
+/* ACHIEVEMENTS */
+
+#ach {
+background:var(--ox);
+color:#fff;
+}
+
+#ach .lead {color:#d9c3c8;}
+
+.ag {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+gap:18px;
+margin-top:36px;
+}
+
+.ac {
+padding:26px;
+border-radius:var(--r);
+}
+
+.ac h3 {font-size:1.25rem;margin-bottom:2px;}
+.ac .m {font-size:.85rem;color:#e5c97d;margin-bottom:14px;}
+
+.ac ul {
+list-style:none;
+display:grid;
+gap:8px;
+}
+
+.ac li {
+display:flex;
+justify-content:space-between;
+gap:10px;
+font-size:.93rem;
+padding-bottom:8px;
+border-bottom:1px solid rgba(255,255,255,.12);
+}
+
+/* NEWS */
+
+.nl {
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:36px;
+margin-top:34px;
+}
+
+.ni {
+padding:18px 0;
+border-bottom:1px solid var(--mist);
+}
+
+.ni small {
+color:var(--red);
+font-weight:700;
+}
+
+.ev {
+display:flex;
+gap:16px;
+align-items:center;
+padding:14px 0;
+border-bottom:1px solid var(--mist);
+}
+
+.ev b {
+min-width:74px;
+text-align:center;
+padding:8px;
+border-radius:12px;
+background:var(--ox);
+color:#fff;
+}
+
+/* GALLERY */
+
+#gal {background:#fff;}
+
+.gg {
+columns:3;
+column-gap:14px;
+margin-top:34px;
+}
+
+.gg button {
+display:block;
+width:100%;
+margin-bottom:14px;
+border:0;
+padding:0;
+border-radius:14px;
+overflow:hidden;
+cursor:zoom-in;
+}
+
+.gg img {
+width:100%;
+transition:transform .5s;
+}
+
+.gg button:hover img {transform:scale(1.05);}
+
+dialog {
+border:0;
+background:none;
+max-width:94vw;
+max-height:94vh;
+margin:auto;
+}
+
+dialog::backdrop {
+background:rgba(20,4,8,.85);
+}
+
+dialog img {
+max-height:84vh;
+border-radius:14px;
+}
+
+dialog p {
+color:#fff;
+text-align:center;
+margin-top:10px;
+}
+
+/* FACULTY */
+
+.fs {
+display:flex;
+gap:16px;
+overflow-x:auto;
+padding:30px 0 14px;
+}
+
+.fc {
+flex:0 0 180px;
+text-align:center;
+}
+
+.fc .p {
+width:130px;
+height:130px;
+margin:0 auto 12px;
+border-radius:50%;
+overflow:hidden;
+background:var(--mist);
+display:grid;
+place-items:center;
+font:700 2rem Fraunces,serif;
+color:var(--red);
+border:3px solid var(--brass);
+}
+
+.fc .p img {
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.fc b {display:block;font-size:.95rem;}
+.fc span {font-size:.82rem;color:var(--mut);}
+
+/* ADMISSIONS */
+
+#adm {
+background:linear-gradient(135deg,var(--ox),#6b1426);
+color:#fff;
+}
+
+.form {
+padding:28px;
+display:grid;
+gap:12px;
+}
+
+.form input,.form select,.form textarea {
+width:100%;
+padding:13px 15px;
+border-radius:12px;
+border:1px solid rgba(255,255,255,.3);
+background:rgba(255,255,255,.12);
+color:#fff;
+font:inherit;
+}
+
+.form ::placeholder {color:#e2cfd3;}
+.form option {color:#000;}
+
+.form .r {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+#msg {
+font-size:.92rem;
+min-height:1.4em;
+color:#f3d98b;
+}
+
+/* FOOTER */
+
+footer {
+background:#1b0509;
+color:#d9c8cb;
+padding:56px 0 28px;
+font-size:.92rem;
+}
+
+.fg {
+display:grid;
+grid-template-columns:1.4fr 1fr 1fr;
+gap:36px;
+}
+
+.fg h3 {
+font-size:1.05rem;
+color:#fff;
+margin-bottom:10px;
+}
+
+.fg a {
+display:block;
+text-decoration:none;
+padding:3px 0;
+}
+
+.cp {
+margin-top:34px;
+padding-top:18px;
+border-top:1px solid rgba(255,255,255,.12);
+font-size:.82rem;
+}
+
+/* CHATBOT */
+
+#cb {
+position:fixed;
+right:18px;
+bottom:18px;
+z-index:60;
+width:58px;
+height:58px;
+border-radius:50%;
+border:0;
+font-size:1.5rem;
+cursor:pointer;
+background:var(--brass);
+}
+
+#cw {
+position:fixed;
+right:18px;
+bottom:90px;
+z-index:60;
+width:min(360px,calc(100vw - 36px));
+height:min(470px,70vh);
+display:none;
+flex-direction:column;
+border-radius:var(--r);
+overflow:hidden;
+background:#fff;
+}
+
+#cw.o {display:flex;}
+
+#ch {
+background:var(--ox);
+color:#fff;
+padding:14px 16px;
+font-weight:700;
+}
+
+#cm {
+flex:1;
+overflow:auto;
+padding:14px;
+display:flex;
+flex-direction:column;
+gap:8px;
+background:var(--paper);
+}
+
+.mb {
+max-width:85%;
+padding:9px 13px;
+border-radius:14px;
+font-size:.9rem;
+white-space:pre-line;
+}
+
+.bot {
+background:#fff;
+border:1px solid var(--mist);
+}
+
+.me {
+align-self:flex-end;
+background:var(--red);
+color:#fff;
+}
+
+#cq {
+display:flex;
+gap:6px;
+flex-wrap:wrap;
+padding:8px 12px 0;
+background:var(--paper);
+}
+
+#cq button {
+border:1px solid var(--mist);
+background:#fff;
+border-radius:99px;
+padding:4px 11px;
+cursor:pointer;
+}
+
+#cf {
+display:flex;
+gap:6px;
+padding:10px;
+background:var(--paper);
+}
+
+#cf input {
+flex:1;
+padding:10px 12px;
+border-radius:99px;
+border:1px solid var(--mist);
+font:inherit;
+}
+
+#cf button {
+border:0;
+border-radius:99px;
+padding:0 16px;
+background:var(--red);
+color:#fff;
+font-weight:700;
+cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+.menu {display:block;}
+
+.links {
+position:absolute;
+top:calc(100% + 8px);
+left:0;
+right:0;
+flex-direction:column;
+padding:10px;
+border-radius:18px;
+background:rgba(58,10,21,.88);
+display:none;
+}
+
+.links.o {display:flex;}
+
+.hg,.two,.nl,.fg {
+grid-template-columns:1fr;
+}
+
+.hg {gap:36px;}
+
+.arch {
+max-width:360px;
+margin:auto;
+}
+
+.stats .wrap {
+grid-template-columns:1fr 1fr;
+}
+
+.stages {
+grid-template-columns:1fr 1fr;
+}
+
+.gg {columns:2;}
+
+section {padding:72px 0;}
+}
+
+@media(max-width:520px) {
+.gg {columns:1;}
+.form .r {grid-template-columns:1fr;}
+.facts,.stages {grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav id="nav">
+<a class="brand" href="#top">
+<img src="images/logo.webp" alt="School logo">
+St. Mary's School
+</a>
+
+<button class="menu" id="menu">☰</button>
+
+<ul class="links" id="links">
+<li><a href="#about">About</a></li>
+<li><a href="#academics">Academics</a></li>
+<li><a href="#ach">Achievements</a></li>
+<li><a href="#news">News</a></li>
+<li><a href="#gal">Gallery</a></li>
+<li><a href="#staff">Faculty</a></li>
+<li><a href="#adm">Apply</a></li>
+</ul>
+</nav>
+
+<header id="hero">
+<div class="wrap hg" id="top">
+
+<div>
+<span class="tag">Est. 1981 · Diocese of Varanasi · ICSE & ISC · UP 081</span>
+
+<h1 class="hero-t">St. Mary's School, Bhadohi</h1>
+
+<p class="verse">"How lovely is your dwelling place, O Lord…"</p>
+
+<a class="btn b1" href="#adm">Apply for 2026–27</a>
+<a class="btn b2" href="#gal">See the campus</a>
+</div>
+
+<div class="arch">
+<img src="images/hero.webp" alt="School building">
+<div class="gl">
+<b>Admissions open 2026–27</b><br>
+LKG to Class XII · Nai Bazar, Bhadohi
+</div>
+</div>
+
+</div>
+</header>
+
+<div class="stats">
+<div class="wrap">
+<div class="st"><b>1981</b><span>Founded</span></div>
+<div class="st"><b>1680+</b><span>Students</span></div>
+<div class="st"><b>40+</b><span>Teachers</span></div>
+<div class="st"><b>28</b><span>Classrooms</span></div>
+</div>
+</div>
+
+<section id="about">
+<div class="wrap two">
+<div>
+<h2 class="h2">A school built on faith and service</h2>
+
+<p class="lead">
+St. Mary's is a minority institution run by the Catholic Diocese of Varanasi, with the Queen of the Apostles' Sisters (S.R.A.). It is an English-medium, co-educational school affiliated to the CISCE, New Delhi.
+</p>
+
+<div class="facts">
+<div><b>Board</b>ICSE / ISC, code UP 081</div>
+<div><b>Classes</b>LKG to XII</div>
+<div><b>Timings</b>Mon–Sat, 7:30 AM – 2:30 PM</div>
+<div><b>Parent meet</b>PTM every Saturday</div>
+</div>
+</div>
+
+<img src="images/building.webp" alt="School building">
+</div>
+</section>
+
+<section id="academics">
+<div class="wrap">
+<h2 class="h2">From first steps to board exams</h2>
+
+<p class="lead">
+28 classrooms, each section with a class teacher and 60+ students. Classes IX and X have 3 sections; all others have 2.
+</p>
+
+<div class="stages">
+<div class="stage"><small>LKG – UKG</small><h3>Pre-Primary</h3><p>120+ children learning through play.</p></div>
+<div class="stage"><small>Class I – V</small><h3>Primary</h3><p>Reading, numbers and curiosity.</p></div>
+<div class="stage"><small>Class VI – VIII</small><h3>Middle</h3><p>Subjects deepen; labs begin.</p></div>
+<div class="stage"><small>Class IX – X</small><h3>ICSE</h3><p>Board preparation, 3 sections.</p></div>
+<div class="stage"><small>Class XI – XII</small><h3>ISC</h3><p>Science and Commerce streams.</p></div>
+</div>
+</div>
+</section>
+
+<section id="ach">
+<div class="wrap">
+<h2 class="h2">Marians on the podium</h2>
+<p class="lead">Medals and selections from CISCE zonal and regional meets.</p>
+<div class="ag" id="ag"></div>
+</div>
+</section>
+
+<section id="news">
+<div class="wrap">
+<h2 class="h2">News and upcoming events</h2>
+<div class="nl">
+<div id="nl"></div>
+<div id="el"></div>
+</div>
+</div>
+</section>
+
+<section id="gal">
+<div class="wrap">
+<h2 class="h2">Around the campus</h2>
+<p class="lead">Tap any photo to enlarge it.</p>
+<div class="gg" id="gg"></div>
+</div>
+</section>
+
+<dialog id="lb">
+<img id="li" alt="">
+<p id="lc"></p>
+</dialog>
+
+<section id="staff">
+<div class="wrap">
+<h2 class="h2">Our faculty</h2>
+<div class="fs" id="fs"></div>
+</div>
+</section>
+
+<section id="adm">
+<div class="wrap two">
+
+<div>
+<h2 class="h2">Admissions open for 2026–27</h2>
+<p class="lead" style="color:#e2cfd3">
+Send an enquiry and the school office will call you back.
+</p>
+
+<p style="margin-top:22px">
+<a class="btn b1" href="tel:+918609971888">Call 86099 71888</a>
+<a class="btn b2" href="https://wa.me/918609971888">WhatsApp</a>
+</p>
+</div>
+
+<form class="form gl" name="enquiry" method="POST" action="/" data-netlify="true" id="ef">
+
+<input type="hidden" name="form-name" value="enquiry">
+
+<div class="r">
+<input name="parent" placeholder="Parent's name" required>
+<input name="phone" type="tel" placeholder="Phone number" required>
+</div>
+
+<div class="r">
+<input name="child" placeholder="Child's name" required>
+
+<select name="class" required>
+<option value="">Class applying for</option>
+<option>LKG</option>
+<option>UKG</option>
+<option>I – V</option>
+<option>VI – VIII</option>
+<option>IX – X</option>
+<option>XI – XII</option>
+</select>
+</div>
+
+<textarea name="message" rows="3" placeholder="Your message"></textarea>
+
+<button class="btn b1" type="submit">Send enquiry</button>
+<p id="msg"></p>
+
+</form>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="fg">
+
+<div>
+<h3>St. Mary's School</h3>
+<p>Nai Bazar, Bhadohi, Sant Ravidas Nagar, Uttar Pradesh – 221409</p>
+<p>Knowledge · Faith · Service</p>
+</div>
+
+<div>
+<h3>Explore</h3>
+<a href="#about">About</a>
+<a href="#academics">Academics</a>
+<a href="#ach">Achievements</a>
+<a href="#gal">Gallery</a>
+</div>
+
+<div>
+<h3>Contact</h3>
+<a href="tel:+918609971888">86099 71888</a>
+<a href="mailto:stmarysbhdh@gmail.com">stmarysbhdh@gmail.com</a>
+<a href="#adm">Send an enquiry</a>
+</div>
+
+</div>
+
+<p class="cp">
+© 2026 St. Mary's School, Bhadohi.
+</p>
+</div>
+</footer>
+
+<button id="cb">💬</button>
+
+<div id="cw">
+<div id="ch">Ask St. Mary's</div>
+<div id="cm"></div>
+
+<div id="cq">
+<button>Admission</button>
+<button>Timings</button>
+<button>Contact</button>
+<button>Board</button>
+</div>
+
+<form id="cf">
+<input id="ci" placeholder="Type your question">
+<button>Send</button>
+</form>
+</div>
+
+<script src="data.js"></script>
+
+<script>
+const $ = s => document.querySelector(s);
+
+// Navigation
+const nav = $('#nav');
+const links = $('#links');
+
+addEventListener('scroll', () => {
+nav.classList.toggle('s', scrollY > 40);
+});
+
+$('#menu').onclick = e => {
+const open = links.classList.toggle('o');
+e.target.setAttribute('aria-expanded',open);
+};
+
+links.onclick = e => {
+if(e.target.tagName === 'A') {
+links.classList.remove('o');
+}
+};
+
+// Achievements
+const ACH = [
+{
+t:'CISCE Zonal Badminton 2025–26',
+m:'Held at BHU',
+g:[
+{
+h:'Under 19 Boys',
+p:[
+['Ayaan Ansari, XII','Silver'],
+['Arsalan Ansari, XII','Silver'],
+['Rudra Pratap Singh, XI','Silver']
+]
+}
+]
+}
+];
+
+$('#ag').innerHTML = ACH.map(a => `
+<article class="ac gl">
+<h3>${a.t}</h3>
+<div class="m">${a.m}</div>
+</article>
+`).join('');
+
+// News
+const NEWS = [
+['2025–26 session','3 Marians win Silver at CISCE Zonal Badminton'],
+['May 2026','5 students selected for CISCE Regional Athletics'],
+['2026','Atal Tinkering Lab now open for students']
+];
+
+$('#nl').innerHTML = NEWS.map(n => `
+<div class="ni">
+<small>${n[0]}</small>
+<p>${n[1]}</p>
+</div>
+`).join('');
+
+// Chatbot
+const KB = [
+[/admission|apply/i,
+'Admissions for 2026–27 are open for LKG to Class XII. Call 86099 71888.'],
+
+[/time|hour/i,
+'School timings: Monday to Saturday, 7:30 AM to 2:30 PM.'],
+
+[/contact|phone|email/i,
+'Phone: 86099 71888\nEmail: stmarysbhdh@gmail.com'],
+
+[/board|icse|isc/i,
+'The school is affiliated to CISCE, New Delhi (ICSE/ISC), code UP 081.']
+];
+
+const cm = $('#cm');
+
+const say = (text, type) => {
+const d = document.createElement('div');
+d.className = 'mb ' + type;
+d.textContent = text;
+cm.append(d);
+};
+
+const ask = q => {
+if(!q.trim()) return;
+say(q,'me');
+
+const answer = KB.find(k => k[0].test(q));
+
+setTimeout(() => {
+say(answer ? answer[1] :
+'Please contact the school office at 86099 71888.','bot');
+},300);
+};
+
+say('Namaste! Welcome to St. Mary’s School.','bot');
+
+$('#cb').onclick = () => {
+$('#cw').classList.toggle('o');
+};
+
+$('#cf').onsubmit = e => {
+e.preventDefault();
+ask($('#ci').value);
+$('#ci').value = '';
+};
+
+$('#cq').onclick = e => {
+if(e.target.tagName === 'BUTTON') {
+ask(e.target.textContent);
+}
+};
+</script>
+
+</body>
+</html>
